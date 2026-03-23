@@ -1,0 +1,159 @@
+{
+    "PNRR_C10": {
+        "nume": "PNRR Componenta 10 – Fondul Local",
+        "sursa_legala": "OUG 133/2021, Ghidul PNRR C10",
+        "domeniu": "Infrastructura locală (apă, canalizare, drumuri, mobilitate)",
+        "rata_finantare": 100.0,
+        "tva_eligibil": true,
+        "reguli_eligibilitate": {
+            "Cap_3_5_Proiectare": {
+                "limita_procentuala": 5.0,
+                "baza_calcul": "CAPITOLUL 4",
+                "descriere": "Cheltuielile pentru proiectare (3.5) nu pot depăși 5% din valoarea investiției de bază (Cap 4).",
+                "referinta": "Ghid PNRR C10, Anexa 5, Art. 4.2"
+            },
+            "Cap_3_7_Consultanta": {
+                "limita_procentuala": 5.0,
+                "baza_calcul": "CAPITOLUL 4",
+                "descriere": "Cheltuielile pentru consultanță (3.7) sunt limitate la 5% din investiția de bază.",
+                "referinta": "Ghid PNRR C10, Anexa 5, Art. 4.3"
+            },
+            "Cap_5_3_Diverse_Neprevazute": {
+                "limita_procentuala": 10.0,
+                "baza_calcul": ["1.2", "1.3", "CAPITOLUL 2", "CAPITOLUL 3", "CAPITOLUL 4"],
+                "descriere": "Diverse și neprevăzute (5.3) max 10% din suma capitolelor 1.2, 1.3, 2, 3 și 4.",
+                "referinta": "HG 907/2016, Art. 5, alin (1)"
+            },
+            "Cap_1_5_Organizare_Santier": {
+                "limita_procentuala": 2.5,
+                "baza_calcul": "CAPITOLUL 4",
+                "descriere": "Cheltuielile pentru organizarea de șantier (1.5) max 2.5% din Cap 4.",
+                "referinta": "HG 907/2016, Anexa 7"
+            }
+        },
+        "praguri_specifice": {
+            "Statii_Incarcare_Electrica": "Accesate suplimentar față de prealocare",
+            "Documentatii_GIS": "Eligibile conform ghidului specific"
+        }
+    },
+    "AFM_Apa_Canal": {
+        "nume": "AFM – Sisteme de alimentare cu apă și canalizare",
+        "sursa_legala": "Legea nr. 292/2018, Ghid AFM Apa-Canal",
+        "domeniu": "Infrastructură apă și canalizare",
+        "rata_finantare": 80.0,
+        "tva_eligibil": false,
+        "reguli_eligibilitate": {
+            "Cap_3_7_Consultanta": {
+                "limita_procentuala": 4.0,
+                "baza_calcul": "CAPITOLUL 4",
+                "descriere": "Consultanța este limitată la 4% conform ghidului AFM.",
+                "referinta": "Ghid AFM Apa-Canal, Cap. III, pct. 2"
+            },
+            "Cap_3_5_Proiectare": {
+                "limita_procentuala": 4.0,
+                "baza_calcul": "CAPITOLUL 4",
+                "descriere": "Proiectarea este limitată la 4% conform ghidului AFM.",
+                "referinta": "Ghid AFM Apa-Canal, Cap. III, pct. 2"
+            },
+            "Cap_5_3_Diverse_Neprevazute": {
+                "limita_procentuala": 5.0,
+                "baza_calcul": ["CAPITOLUL 1", "CAPITOLUL 2", "CAPITOLUL 3", "CAPITOLUL 4"],
+                "descriere": "Diverse și neprevăzute limitate la 5% pentru proiectele AFM.",
+                "referinta": "Ghid AFM Apa-Canal, Cap. III, pct. 3"
+            }
+        }
+    },
+    "PNRR_C15": {
+        "nume": "PNRR Componenta 15 – Educație",
+        "sursa_legala": "OUG 133/2021, Ghidul PNRR C15",
+        "domeniu": "Infrastructura educațională (creșe, grădinițe, școli)",
+        "rata_finantare": 100.0,
+        "tva_eligibil": true,
+        "reguli_eligibilitate": {
+            "Cap_3_5_Proiectare": {
+                "limita_procentuala": 5.0,
+                "baza_calcul": "CAPITOLUL 4",
+                "descriere": "Proiectare max 5% din investiția de bază.",
+                "referinta": "Ghid PNRR C15, Anexa 3"
+            },
+            "Cap_3_7_Consultanta": {
+                "limita_procentuala": 5.0,
+                "baza_calcul": "CAPITOLUL 4",
+                "descriere": "Consultanță max 5% din investiția de bază.",
+                "referinta": "Ghid PNRR C15, Anexa 3"
+            },
+            "Cap_5_3_Diverse_Neprevazute": {
+                "limita_procentuala": 10.0,
+                "baza_calcul": ["1.2", "1.3", "CAPITOLUL 2", "CAPITOLUL 3", "CAPITOLUL 4"],
+                "descriere": "Diverse și neprevăzute max 10%.",
+                "referinta": "HG 907/2016, Art. 5"
+            },
+            "Dotari_Mobilier": {
+                "limita_procentuala": 15.0,
+                "baza_calcul": "CAPITOLUL 4",
+                "descriere": "Dotările cu mobilier și echipamente (subcap. 4.1) max 15% din Cap 4 pentru C15.",
+                "referinta": "Ghid PNRR C15, Cap. 5, pct. 3"
+            }
+        }
+    },
+    "PNRR_C5": {
+        "nume": "PNRR Componenta 5 – Valul Renovării",
+        "sursa_legala": "OUG 133/2021, Ghidul PNRR C5",
+        "domeniu": "Eficiență energetică clădiri publice",
+        "rata_finantare": 100.0,
+        "tva_eligibil": true,
+        "reguli_eligibilitate": {
+            "Cap_3_5_Proiectare": {
+                "limita_procentuala": 5.0,
+                "baza_calcul": "CAPITOLUL 4",
+                "descriere": "Proiectare + expertiză tehnică + audit energetic max 5% din Cap 4.",
+                "referinta": "Ghid PNRR C5, Anexa 4"
+            },
+            "Cap_3_7_Consultanta": {
+                "limita_procentuala": 3.0,
+                "baza_calcul": "CAPITOLUL 4",
+                "descriere": "Consultanța (management proiect + dirigentie) max 3% din Cap 4.",
+                "referinta": "Ghid PNRR C5, Anexa 4, pct. 5"
+            },
+            "Cap_5_3_Diverse_Neprevazute": {
+                "limita_procentuala": 5.0,
+                "baza_calcul": ["1.2", "1.3", "CAPITOLUL 2", "CAPITOLUL 3", "CAPITOLUL 4"],
+                "descriere": "Rezerva pentru neprevăzute max 5% (limită strictă C5).",
+                "referinta": "Ghid PNRR C5, Cap. IV"
+            }
+        }
+    },
+    "HG907_General": {
+        "nume": "HG 907/2016 – Reguli Generale Deviz",
+        "sursa_legala": "HG 907/2016 privind etapele de elaborare și conținutul-cadru al documentațiilor tehnico-economice",
+        "domeniu": "General – orice proiect finanțat din fonduri publice",
+        "rata_finantare": 100.0,
+        "tva_eligibil": true,
+        "reguli_eligibilitate": {
+            "Cap_3_5_Proiectare": {
+                "limita_procentuala": 5.0,
+                "baza_calcul": "CAPITOLUL 4",
+                "descriere": "Proiectare (DTAC, PT, DE) max 5% din investiția de bază.",
+                "referinta": "HG 907/2016, Anexa nr. 7"
+            },
+            "Cap_3_7_Consultanta": {
+                "limita_procentuala": 5.0,
+                "baza_calcul": "CAPITOLUL 4",
+                "descriere": "Consultanță (management proiect, dirigentie, audit) max 5% din Cap 4.",
+                "referinta": "HG 907/2016, Anexa nr. 7"
+            },
+            "Cap_5_3_Diverse_Neprevazute": {
+                "limita_procentuala": 10.0,
+                "baza_calcul": ["1.2", "1.3", "CAPITOLUL 2", "CAPITOLUL 3", "CAPITOLUL 4"],
+                "descriere": "Diverse și neprevăzute max 10% (pentru lucrări cu risc mediu/ridicat).",
+                "referinta": "HG 907/2016, Art. 5, alin (1) lit. b"
+            },
+            "Cap_1_5_Organizare_Santier": {
+                "limita_procentuala": 2.5,
+                "baza_calcul": "CAPITOLUL 4",
+                "descriere": "Organizare de șantier (Cap 1.5) max 2.5% din Cap 4.",
+                "referinta": "HG 907/2016, Anexa nr. 7, pct. 1.5"
+            }
+        }
+    }
+}

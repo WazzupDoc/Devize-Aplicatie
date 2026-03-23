@@ -1,0 +1,703 @@
+{
+  "_meta": {
+    "versiune": "3.0",
+    "ultima_actualizare": "2024-03-23",
+    "surse": [
+      "HG 907/2016 + HG 1116/2023 - Deviz General",
+      "Ghid PNRR C10 - Ordinul MDLPA 999/2022, MO 467/2022",
+      "Ghid PNRR C5 Valul Renovarii - Ordinul MDLPA 443/2022, MO 291/2022",
+      "Ghid PNRR C15 Educatie - Ordinul MDLPA 1254/2022, MO 623/2022",
+      "Ghid AFM Apa-Canal - Ordinul AFM 475/2024, MO 180/2024",
+      "Decizie 30/11.11.2019 - Standarde de cost (procente maxime)",
+      "PNRR C1 Managementul Apei - Ghid specific 8.12.2022"
+    ]
+  },
+
+  "HG907_General": {
+    "id": "HG907_General",
+    "nume": "HG 907/2016 – Reguli Generale Deviz",
+    "sursa_legala": "HG nr. 907/2016 modificat prin HG 1116/2023, MO 1058/2023",
+    "domeniu": "General – orice proiect finanțat din fonduri publice",
+    "rata_finantare_max": 100.0,
+    "tva_eligibil": true,
+    "tip_finantare": "Orice sursa publica nationala/europeana",
+    "structura_deviz_hg907": {
+      "CAPITOLUL 1": {
+        "denumire": "Cheltuieli pentru obtinerea si amenajarea terenului",
+        "subcapitole": {
+          "1.1": "Obtinerea terenului",
+          "1.2": "Amenajarea terenului",
+          "1.3": "Amenajari pentru protectia mediului si aducerea la starea initiala",
+          "1.4": "Cheltuieli pentru relocarea/protectia utilitatilor",
+          "1.5": "Cheltuieli aferente organizarii de santier - incluse in Cap 5.1"
+        }
+      },
+      "CAPITOLUL 2": {
+        "denumire": "Cheltuieli pentru asigurarea utilitatilor necesare obiectivului de investitii"
+      },
+      "CAPITOLUL 3": {
+        "denumire": "Cheltuieli pentru proiectare si asistenta tehnica",
+        "subcapitole": {
+          "3.1": "Studii (studii de teren, raport privind impactul asupra mediului, alte studii)",
+          "3.1.1": "Studii de teren",
+          "3.1.2": "Raport privind impactul asupra mediului",
+          "3.1.3": "Alte studii specifice",
+          "3.2": "Documentatii-suport si cheltuieli pentru obtinerea de avize, acorduri si autorizatii",
+          "3.3": "Expertizare tehnica",
+          "3.4": "Certificarea performantei energetice si auditul energetic al cladirilor",
+          "3.5": "Proiectare",
+          "3.5.1": "Tema de proiectare",
+          "3.5.2": "Studiu de prefezabilitate",
+          "3.5.3": "Studiu de fezabilitate/DALI si deviz general",
+          "3.5.4": "DTAC - Documentatia tehnica pentru autorizarea executarii lucrarilor",
+          "3.5.5": "Verificarea tehnica de calitate a proiectului tehnic si a detaliilor de executie",
+          "3.5.6": "Proiect tehnic si detalii de executie",
+          "3.6": "Organizarea procedurilor de achizitie publica",
+          "3.7": "Consultanta",
+          "3.7.1": "Managementul de proiect pentru obiectivul de investitii",
+          "3.7.2": "Auditul financiar",
+          "3.8": "Asistenta tehnica",
+          "3.8.1": "Asistenta tehnica din partea proiectantului pe perioada executiei lucrarilor si la receptia finala",
+          "3.8.2": "Dirigentie de santier"
+        }
+      },
+      "CAPITOLUL 4": {
+        "denumire": "Cheltuieli pentru investitia de baza",
+        "nota": "Reprezinta BAZA DE CALCUL pentru limitele procentuale Cap 3.5, 3.7, 5.1",
+        "subcapitole": {
+          "4.1": "Constructii si instalatii",
+          "4.2": "Montaj utilaje, echipamente tehnologice si functionale",
+          "4.3": "Utilaje, echipamente tehnologice si functionale care necesita montaj",
+          "4.4": "Utilaje, echipamente tehnologice si functionale care nu necesita montaj si echipamente de transport",
+          "4.5": "Dotari",
+          "4.6": "Active necorporale"
+        }
+      },
+      "CAPITOLUL 5": {
+        "denumire": "Alte cheltuieli",
+        "subcapitole": {
+          "5.1": "Organizare de santier",
+          "5.1.1": "Lucrari de constructii si instalatii aferente organizarii de santier",
+          "5.1.2": "Cheltuieli conexe organizarii santierului",
+          "5.2": "Comisioane, cote, taxe, costul creditului",
+          "5.2.1": "Comisioane, dobanzi, credit",
+          "5.2.2": "Cota ISC pentru controlul calitatii in constructii (0.5% din C+M)",
+          "5.2.3": "Cota ISC pt controlul statului in amenajarea teritoriului (0.1% din C+M)",
+          "5.2.4": "Cota aferenta Inspectoratului de Stat in Constructii",
+          "5.2.5": "Cota fondului social al constructorilor",
+          "5.3": "Cheltuieli diverse si neprevazute",
+          "5.4": "Cheltuieli pentru informare si publicitate"
+        }
+      },
+      "CAPITOLUL 6": {
+        "denumire": "Cheltuieli pentru probe tehnologice si teste si predare la beneficiar",
+        "subcapitole": {
+          "6.1": "Pregatirea personalului de exploatare",
+          "6.2": "Probe tehnologice si teste"
+        }
+      }
+    },
+    "reguli_eligibilitate": {
+      "Cap_3_5_Proiectare": {
+        "subcapitol": "3.5",
+        "denumire": "Proiectare (SF/DALI/PT/DTAC)",
+        "limita_procentuala": 5.0,
+        "baza_calcul": "CAPITOLUL 4",
+        "baza_calcul_subcapitole": ["CAPITOLUL 4"],
+        "descriere": "Cheltuielile de proiectare (3.5) nu pot depasi 5% din valoarea investitiei de baza (Cap 4). Include: SF/DALI, DTAC, verificare calitate, proiect tehnic.",
+        "referinta": "HG 907/2016, Anexa 7 + Decizia ICCJ 30/2019",
+        "nota_audit": "Verificata sistematic de Curtea de Conturi si UCVAP"
+      },
+      "Cap_3_7_Consultanta": {
+        "subcapitol": "3.7",
+        "denumire": "Consultanta (management proiect + audit)",
+        "limita_procentuala": 5.0,
+        "baza_calcul": "CAPITOLUL 4",
+        "baza_calcul_subcapitole": ["CAPITOLUL 4"],
+        "descriere": "Cheltuielile de consultanta (3.7) = management de proiect + audit financiar, limitate la 5% din Cap 4.",
+        "referinta": "HG 907/2016, Anexa 7 + Decizia ICCJ 30/2019",
+        "nota_audit": "Cel mai frecvent depasit in practica; risc major la audit"
+      },
+      "Cap_3_8_Asistenta_Tehnica": {
+        "subcapitol": "3.8",
+        "denumire": "Asistenta tehnica (AT proiectant + dirigentie)",
+        "limita_procentuala": 3.0,
+        "baza_calcul": "CAPITOLUL 4",
+        "baza_calcul_subcapitole": ["CAPITOLUL 4"],
+        "descriere": "Asistenta tehnica (3.8) = AT din partea proiectantului + dirigentie de santier, max 3% din Cap 4. Nota: in unele ghiduri se cumuleaza cu 3.5.",
+        "referinta": "HG 907/2016, Anexa 7",
+        "nota_audit": "Deseori cumulata cu 3.5 in calcul"
+      },
+      "Cap_5_1_Organizare_Santier": {
+        "subcapitol": "5.1",
+        "denumire": "Organizare de santier",
+        "limita_procentuala": 2.5,
+        "baza_calcul": "CAPITOLUL 4",
+        "baza_calcul_subcapitole": ["CAPITOLUL 4"],
+        "descriere": "Cheltuieli organizare santier (5.1) = lucrari provizorii + cheltuieli conexe, max 2.5% din Cap 4.",
+        "referinta": "HG 907/2016, Anexa 7 + Decizia ICCJ 30/2019 (maxim absolut)",
+        "nota_audit": "Limita obligatorie conform Deciziei ICCJ"
+      },
+      "Cap_5_3_Diverse_Neprevazute_Nou": {
+        "subcapitol": "5.3",
+        "denumire": "Diverse si neprevazute – obiectiv NOU",
+        "limita_procentuala": 10.0,
+        "baza_calcul": "SUMA_SPECIFICA",
+        "baza_calcul_subcapitole": ["1.2", "1.3", "1.4", "CAPITOLUL 2", "3.5", "3.8", "CAPITOLUL 4"],
+        "descriere": "Diverse si neprevazute (5.3) max 10% pentru obiective NOI de investitii, calculat din suma capitolelor 1.2+1.3+1.4+2+3.5+3.8+4 (conform HG 907/2016 art. 10 + Nota de Fundamentare).",
+        "referinta": "HG 907/2016 modificat HG 1116/2023, Nota de Fundamentare HG 907",
+        "tip": "obiectiv_nou"
+      },
+      "Cap_5_3_Diverse_Neprevazute_Interventie": {
+        "subcapitol": "5.3",
+        "denumire": "Diverse si neprevazute – DALI (interventie)",
+        "limita_procentuala": 20.0,
+        "baza_calcul": "SUMA_SPECIFICA",
+        "baza_calcul_subcapitole": ["1.2", "1.3", "1.4", "CAPITOLUL 2", "3.5", "3.8", "CAPITOLUL 4"],
+        "descriere": "Diverse si neprevazute (5.3) max 20% pentru lucrari de INTERVENTIE la constructii existente (DALI), risc mai mare fata de obiective noi.",
+        "referinta": "HG 907/2016 modificat HG 1116/2023",
+        "tip": "interventie"
+      },
+      "Cap_5_2_2_Cota_ISC_Calitate": {
+        "subcapitol": "5.2.2",
+        "denumire": "Cota ISC control calitate",
+        "limita_procentuala": 0.5,
+        "baza_calcul": "CM",
+        "baza_calcul_subcapitole": ["4.1", "4.2", "5.1.1"],
+        "descriere": "Cota ISC pentru controlul calitatii in constructii = 0.5% din valoarea lucrarilor de constructii-montaj (C+M).",
+        "referinta": "Legea 10/1995 republicata, HG 907/2016",
+        "calculat_automat": true
+      },
+      "Cap_5_2_3_Cota_ISC_Teritoriu": {
+        "subcapitol": "5.2.3",
+        "denumire": "Cota ISC amenajare teritoriu",
+        "limita_procentuala": 0.1,
+        "baza_calcul": "CM",
+        "baza_calcul_subcapitole": ["4.1", "4.2", "5.1.1"],
+        "descriere": "Cota ISC pentru controlul statului in amenajarea teritoriului = 0.1% din C+M.",
+        "referinta": "Legea 50/1991, HG 907/2016",
+        "calculat_automat": true
+      }
+    },
+    "cheltuieli_neeligibile_generale": [
+      "Cheltuieli bancare (comisioane, dobanzi, diferente curs valutar)",
+      "Amenzi, penalitati, cheltuieli de judecata",
+      "Cheltuieli pentru garantii emise de banci sau institutii financiare",
+      "TVA recuperabila/rambursabila",
+      "Cheltuieli efectuate inainte de perioada de eligibilitate",
+      "Achizitii de teren peste 10% din cheltuielile eligibile totale (regula UE generala)",
+      "Cheltuieli legate de contracte de leasing"
+    ],
+    "indicatori_structurali": {
+      "cm_din_total": {
+        "descriere": "Valoarea lucrarilor de constructii-montaj (C+M) = 4.1 + 4.2 + 5.1.1",
+        "nota": "Folosita pentru calculul cotelor ISC"
+      }
+    }
+  },
+
+  "PNRR_C10": {
+    "id": "PNRR_C10",
+    "nume": "PNRR C10 – Fondul Local (infrastructura locala UAT)",
+    "sursa_legala": "Ordinul MDLPA 999/2022, MO 467 bis/10.05.2022 + Ordinul 2615/2022",
+    "domeniu": "Infrastructura locala: transport, drumuri, mobilitate, digitalizare, locuinte nZEB",
+    "rata_finantare": 100.0,
+    "tva_eligibil": true,
+    "tip_finantare": "Grant PNRR nerambursabil (100%)",
+    "buget_total": "2.1 miliarde euro + suprafinantare OUG 124/2021",
+    "prealocare_per_tip_uat": {
+      "municipiu_resedinta_judet": "12.493.000 EUR",
+      "municipiu_neresedinta": "4.193.550 EUR",
+      "oras": "3.189.815 EUR",
+      "comuna": "324.770 EUR"
+    },
+    "investitii_eligibile": {
+      "I1.1": "Innoirea parcului de vehicule transport public (vehicule nepoluante)",
+      "I1.2": "Infrastructura transport verde – ITS/TIC",
+      "I1.3": "Puncte reincarcare vehicule electrice",
+      "I1.4": "Piste biciclete la nivel local/metropolitan",
+      "I2": "Locuinte nZEB plus pentru tineri/specialisti sanatate si invatamant",
+      "I3": "Reabilitare moderata cladiri publice pentru imbunatatirea serviciilor publice"
+    },
+    "reguli_eligibilitate": {
+      "Cap_3_5_Proiectare": {
+        "subcapitol": "3.5",
+        "denumire": "Proiectare",
+        "limita_procentuala": 5.0,
+        "baza_calcul": "CAPITOLUL 4",
+        "baza_calcul_subcapitole": ["CAPITOLUL 4"],
+        "descriere": "Proiectarea (3.5) max 5% din investitia de baza (Cap 4), conform HG 907/2016. Include SF/DALI, PT, verificare calitate.",
+        "referinta": "Ghid C10, Sectiunea eligibilitate + HG 907/2016 Anexa 7"
+      },
+      "Cap_3_7_Consultanta": {
+        "subcapitol": "3.7",
+        "denumire": "Consultanta (management proiect + audit)",
+        "limita_procentuala": 5.0,
+        "baza_calcul": "CAPITOLUL 4",
+        "baza_calcul_subcapitole": ["CAPITOLUL 4"],
+        "descriere": "Consultanta (3.7) = management proiect + audit financiar, max 5% din Cap 4.",
+        "referinta": "Ghid C10, Sectiunea eligibilitate cheltuieli"
+      },
+      "Cap_3_8_Asistenta_Tehnica": {
+        "subcapitol": "3.8",
+        "denumire": "Asistenta tehnica",
+        "limita_procentuala": 3.0,
+        "baza_calcul": "CAPITOLUL 4",
+        "baza_calcul_subcapitole": ["CAPITOLUL 4"],
+        "descriere": "Asistenta tehnica (3.8) = AT proiectant + dirigentie santier, max 3% din Cap 4.",
+        "referinta": "HG 907/2016 aplicabil C10"
+      },
+      "Cap_5_1_Organizare_Santier": {
+        "subcapitol": "5.1",
+        "denumire": "Organizare de santier",
+        "limita_procentuala": 2.5,
+        "baza_calcul": "CAPITOLUL 4",
+        "baza_calcul_subcapitole": ["CAPITOLUL 4"],
+        "descriere": "Organizare santier (5.1) max 2.5% din Cap 4.",
+        "referinta": "HG 907/2016 Anexa 7, Decizia ICCJ 30/2019"
+      },
+      "Cap_5_3_Diverse_Neprevazute": {
+        "subcapitol": "5.3",
+        "denumire": "Diverse si neprevazute",
+        "limita_procentuala": 10.0,
+        "baza_calcul": "SUMA_SPECIFICA",
+        "baza_calcul_subcapitole": ["1.2", "1.3", "1.4", "CAPITOLUL 2", "3.5", "3.8", "CAPITOLUL 4"],
+        "descriere": "Diverse si neprevazute (5.3) max 10% din suma cap 1.2+1.3+1.4+2+3.5+3.8+4.",
+        "referinta": "HG 907/2016, art. 10 + Nota Fundamentare"
+      }
+    },
+    "conditii_speciale": {
+      "DNSH": "Obligatoriu – principiul Do No Significant Harm trebuie demonstrat prin documente",
+      "statie_incarcare": "Obligatorie cel putin o statie incarcare vehicule electrice pentru C10 I1.3",
+      "perioada_durabilitate": "Minim 5 ani dupa plata finala – nu se poate modifica proprietarul/destinatia",
+      "dubla_finantare": "Strict interzisa – verificare in SMIS/MySMIS2021",
+      "data_eligibilitate_start": "01.02.2020",
+      "semnatura_electronica": "Obligatorie – semnatura electronica extinsa pentru cererea de finantare"
+    },
+    "cheltuieli_neeligibile_specifice": [
+      "TVA recuperabila de la buget",
+      "Achizitia de teren (in principiu neeligibila, exceptii justificate)",
+      "Cheltuieli pentru functionare si mentenanta post-implementare",
+      "Penalitati si amenzi",
+      "Lucrari demarate inainte de 01.02.2020"
+    ]
+  },
+
+  "PNRR_C5_Rezidential": {
+    "id": "PNRR_C5_Rezidential",
+    "nume": "PNRR C5 – Valul Renovarii (cladiri rezidentiale multifamiliale)",
+    "sursa_legala": "Ordinul MDLPA 443/2022, MO 291 bis/25.03.2022 + Ordinul 2612/2022",
+    "domeniu": "Eficienta energetica + consolidare seismica cladiri rezidentiale multifamiliale (blocuri)",
+    "rata_finantare": 100.0,
+    "tva_eligibil": true,
+    "tip_finantare": "Grant PNRR 100% + TVA de la bugetul de stat",
+    "costuri_unitare": {
+      "renovare_moderata_rezidential": "200 EUR/mp arie desfasurata (fara TVA)",
+      "renovare_aprofundata_rezidential": "250 EUR/mp arie desfasurata (fara TVA)",
+      "consolidare_seismica": "500 EUR/mp arie desfasurata (fara TVA)",
+      "statie_incarcare_rapida_22kw": "25.000 EUR/statie (cu 2 puncte)"
+    },
+    "curs_valutar_referinta": "1 EUR = 4.9227 lei (Inforeuro mai 2021, PNRR)",
+    "capitole_eligibile_din_deviz": {
+      "cap1": ["1.2", "1.3", "1.4"],
+      "cap2": "Integral",
+      "cap3": ["3.1", "3.2", "3.3", "3.4", "3.5", "3.6", "3.7.1", "3.8"],
+      "cap4": ["4.1", "4.2", "4.3", "4.4"],
+      "cap5": ["5.1", "5.2.2", "5.2.3", "5.2.4", "5.2.5", "5.3", "5.4"],
+      "cap6": "Integral",
+      "nota": "Cap 1.1 (teren) si 3.7.2 (audit financiar) pot fi neeligibile"
+    },
+    "cerinte_energetice": {
+      "renovare_moderata": "Economii energie primara intre 30-60%",
+      "renovare_aprofundata": "Economii energie primara peste 60%",
+      "certificat_energetic": "Obligatoriu inainte si dupa interventie",
+      "audit_energetic": "Obligatoriu"
+    },
+    "reguli_eligibilitate": {
+      "Cap_3_5_Proiectare": {
+        "subcapitol": "3.5",
+        "denumire": "Proiectare (DALI/PT inclusiv audit energetic)",
+        "limita_procentuala": 5.0,
+        "baza_calcul": "CAPITOLUL 4",
+        "baza_calcul_subcapitole": ["CAPITOLUL 4"],
+        "descriere": "Proiectare (3.5) inclusiv audit energetic si certificat performanta energetica, max 5% din Cap 4.",
+        "referinta": "Ghid C5, Sectiunea cheltuieli eligibile + HG 907/2016"
+      },
+      "Cap_3_7_Consultanta": {
+        "subcapitol": "3.7.1",
+        "denumire": "Management proiect (consultanta eligibila)",
+        "limita_procentuala": 3.0,
+        "baza_calcul": "CAPITOLUL 4",
+        "baza_calcul_subcapitole": ["CAPITOLUL 4"],
+        "descriere": "In C5 este eligibil doar 3.7.1 (management de proiect), nu si 3.7.2 (audit financiar)! Limita: 3% din Cap 4.",
+        "referinta": "Ghid C5 Axa 1/2, Sectiunea cheltuieli eligibile",
+        "atentie": "DOAR 3.7.1 este eligibil in C5! 3.7.2 nu este eligibil."
+      },
+      "Cap_5_1_Organizare_Santier": {
+        "subcapitol": "5.1",
+        "denumire": "Organizare de santier",
+        "limita_procentuala": 2.5,
+        "baza_calcul": "CAPITOLUL 4",
+        "baza_calcul_subcapitole": ["CAPITOLUL 4"],
+        "descriere": "Organizare santier max 2.5% din Cap 4.",
+        "referinta": "HG 907/2016 + Ghid C5"
+      },
+      "Cap_5_3_Diverse_Neprevazute": {
+        "subcapitol": "5.3",
+        "denumire": "Diverse si neprevazute",
+        "limita_procentuala": 20.0,
+        "baza_calcul": "SUMA_SPECIFICA",
+        "baza_calcul_subcapitole": ["1.2", "1.3", "1.4", "CAPITOLUL 2", "3.5", "3.8", "CAPITOLUL 4"],
+        "descriere": "In C5, proiectele sunt DALI (interventie la constructie existenta), deci limita diverse si neprevazute este 20% (nu 10%!) conform HG 907/2016.",
+        "referinta": "HG 907/2016 art. 10 alin (2) lit b) - pentru interventii",
+        "atentie": "LIMITA 20% pentru renovari (interventii), nu 10%!"
+      },
+      "Cap_5_4_Publicitate": {
+        "subcapitol": "5.4",
+        "denumire": "Informare si publicitate",
+        "limita_procentuala": 0.8,
+        "baza_calcul": "TOTAL_ELIGIBIL",
+        "baza_calcul_subcapitole": ["TOTAL"],
+        "descriere": "Minim 0.8% din valoarea cheltuielilor eligibile totale trebuie cheltuit pe informare si publicitate (panouri outdoor minim 6 luni).",
+        "referinta": "Ghid C5, Sectiunea publicitate + Manual identitate vizuala PNRR",
+        "atentie": "Este MINIM, nu maxim! Trebuie asigurata aceasta suma."
+      }
+    },
+    "conditii_speciale": {
+      "durata_durabilitate": "5 ani dupa plata finala",
+      "fond_cladire": "Bloc rezidential multifamilial cu cel putin 4 apartamente",
+      "acordul_proprietarilor": "Minim 2/3 din proprietari trebuie sa fie de acord",
+      "termen_implementare": "Lucrarile trebuie receptionate inainte de 31.12.2024",
+      "DNSH": "Obligatoriu - Lista de verificare DNSH (Anexa E1)"
+    },
+    "cheltuieli_neeligibile_specifice": [
+      "Cap 1.1 – Achizitia de teren",
+      "Cap 3.7.2 – Audit financiar (doar managementul de proiect 3.7.1 este eligibil)",
+      "Lucrari de reparatii/mentenanta curenta care nu duc la economii de energie",
+      "Echipamente si dotari de lux",
+      "Lucrari demarate inainte de 01.02.2020"
+    ]
+  },
+
+  "PNRR_C5_Public": {
+    "id": "PNRR_C5_Public",
+    "nume": "PNRR C5 – Valul Renovarii (cladiri PUBLICE)",
+    "sursa_legala": "Ordinul MDLPA 443/2022 Axa 2 – Schema granturi cladiri publice",
+    "domeniu": "Eficienta energetica + consolidare seismica cladiri publice (scoli, spitale, primarii etc.)",
+    "rata_finantare": 100.0,
+    "tva_eligibil": true,
+    "tip_finantare": "Grant PNRR 100%",
+    "costuri_unitare": {
+      "renovare_moderata_public": "440 EUR/mp arie desfasurata (fara TVA)",
+      "renovare_aprofundata_public": "500 EUR/mp arie desfasurata (fara TVA)"
+    },
+    "curs_valutar_referinta": "1 EUR = 4.9227 lei (Inforeuro mai 2021)",
+    "reguli_eligibilitate": {
+      "Cap_3_5_Proiectare": {
+        "subcapitol": "3.5",
+        "denumire": "Proiectare",
+        "limita_procentuala": 5.0,
+        "baza_calcul": "CAPITOLUL 4",
+        "baza_calcul_subcapitole": ["CAPITOLUL 4"],
+        "descriere": "Proiectare max 5% din Cap 4 inclusiv audit energetic.",
+        "referinta": "Ghid C5 Axa 2 + HG 907/2016"
+      },
+      "Cap_3_7_Consultanta": {
+        "subcapitol": "3.7.1",
+        "denumire": "Management proiect",
+        "limita_procentuala": 3.0,
+        "baza_calcul": "CAPITOLUL 4",
+        "baza_calcul_subcapitole": ["CAPITOLUL 4"],
+        "descriere": "Management proiect (3.7.1) max 3% din Cap 4. Auditul financiar (3.7.2) neeligibil.",
+        "referinta": "Ghid C5 Axa 2",
+        "atentie": "DOAR 3.7.1, nu 3.7.2"
+      },
+      "Cap_5_1_Organizare_Santier": {
+        "subcapitol": "5.1",
+        "denumire": "Organizare de santier",
+        "limita_procentuala": 2.5,
+        "baza_calcul": "CAPITOLUL 4",
+        "baza_calcul_subcapitole": ["CAPITOLUL 4"],
+        "descriere": "Organizare santier max 2.5% din Cap 4.",
+        "referinta": "HG 907/2016 + Ghid C5 Axa 2"
+      },
+      "Cap_5_3_Diverse_Neprevazute": {
+        "subcapitol": "5.3",
+        "denumire": "Diverse si neprevazute",
+        "limita_procentuala": 20.0,
+        "baza_calcul": "SUMA_SPECIFICA",
+        "baza_calcul_subcapitole": ["1.2", "1.3", "1.4", "CAPITOLUL 2", "3.5", "3.8", "CAPITOLUL 4"],
+        "descriere": "Diverse si neprevazute max 20% pentru DALI (interventii). Cladiri publice sunt interventii, deci 20% nu 10%.",
+        "referinta": "HG 907/2016 art. 10 + Ghid C5 Axa 2",
+        "atentie": "20% pentru interventii (DALI), nu 10%!"
+      }
+    }
+  },
+
+  "PNRR_C15_Crese": {
+    "id": "PNRR_C15_Crese",
+    "nume": "PNRR C15 – Educatie – Investitia 1 (construire crese)",
+    "sursa_legala": "Ordinul MDLPA 1254/2022, MO 623 bis/24.06.2022",
+    "domeniu": "Educatie timpurie: constructie, echipare si operationalizare crese (0-3 ani)",
+    "rata_finantare": 100.0,
+    "tva_eligibil": true,
+    "tip_finantare": "Grant PNRR 100% + TVA de la buget de stat",
+    "obiectiv": "Construirea a 110 crese eficiente energetic la nivel national",
+    "capacitati_tipice": {
+      "oras_mic": "40 locuri",
+      "oras_mediu": "70 locuri",
+      "municipiu": "110 locuri"
+    },
+    "conditii_energetice": "Cladirile noi trebuie sa consume cu minim 20% mai putin decat cerinta nZEB nationala",
+    "solicitanti_eligibili": ["municipii resedinta de judet", "municipiu Bucuresti si sectoare", "alte municipii", "orase", "comune"],
+    "valoare_maxima_proiect": "299 milioane euro total (C15 I1), valoare per proiect negociata cu MDLPA",
+    "reguli_eligibilitate": {
+      "Cap_3_5_Proiectare": {
+        "subcapitol": "3.5",
+        "denumire": "Proiectare (SF + PT + DTAC)",
+        "limita_procentuala": 5.0,
+        "baza_calcul": "CAPITOLUL 4",
+        "baza_calcul_subcapitole": ["CAPITOLUL 4"],
+        "descriere": "Proiectare (3.5) max 5% din Cap 4 pentru proiectele de constructii crese.",
+        "referinta": "Ghid C15 I1 + HG 907/2016 Anexa 7"
+      },
+      "Cap_3_7_Consultanta": {
+        "subcapitol": "3.7",
+        "denumire": "Consultanta (management + audit)",
+        "limita_procentuala": 5.0,
+        "baza_calcul": "CAPITOLUL 4",
+        "baza_calcul_subcapitole": ["CAPITOLUL 4"],
+        "descriere": "Consultanta (3.7) = management proiect + audit financiar, max 5% din Cap 4 pentru C15 crese.",
+        "referinta": "Ghid C15 I1 MDLPA"
+      },
+      "Cap_5_1_Organizare_Santier": {
+        "subcapitol": "5.1",
+        "denumire": "Organizare de santier",
+        "limita_procentuala": 2.5,
+        "baza_calcul": "CAPITOLUL 4",
+        "baza_calcul_subcapitole": ["CAPITOLUL 4"],
+        "descriere": "Organizare santier max 2.5% din Cap 4.",
+        "referinta": "HG 907/2016 + Ghid C15"
+      },
+      "Cap_5_3_Diverse_Neprevazute": {
+        "subcapitol": "5.3",
+        "denumire": "Diverse si neprevazute",
+        "limita_procentuala": 10.0,
+        "baza_calcul": "SUMA_SPECIFICA",
+        "baza_calcul_subcapitole": ["1.2", "1.3", "1.4", "CAPITOLUL 2", "3.5", "3.8", "CAPITOLUL 4"],
+        "descriere": "Cresele sunt constructii NOI, deci diverse si neprevazute max 10% din baza de calcul.",
+        "referinta": "HG 907/2016 art. 10 lit a)",
+        "atentie": "10% pentru constructii noi (SF), nu 20%"
+      },
+      "Cap_4_5_Dotari": {
+        "subcapitol": "4.5",
+        "denumire": "Dotari (mobilier, echipamente cresa)",
+        "limita_procentuala": 15.0,
+        "baza_calcul": "CAPITOLUL 4",
+        "baza_calcul_subcapitole": ["CAPITOLUL 4"],
+        "descriere": "Dotarile cu mobilier si echipamente specifice crese (4.5) max 15% din Cap 4. Include: paturi, mese, echipamente bucatarie, etc.",
+        "referinta": "Ghid C15 I1, Sectiunea cheltuieli eligibile dotari"
+      }
+    },
+    "conditii_speciale": {
+      "performanta_energetica": "nZEB – consum minim 20% sub cerinta nationala",
+      "acord_UAT": "Acordul consiliului local/judetean pentru implementare",
+      "operationalizare": "Cresa trebuie operationalizata si sa functioneze minim 5 ani",
+      "DNSH": "Obligatoriu - Declaratie si lista de verificare DNSH",
+      "termen_implementare": "Q4 2025"
+    }
+  },
+
+  "PNRR_C1_Apa": {
+    "id": "PNRR_C1_Apa",
+    "nume": "PNRR C1 – Managementul Apei (retele apa si canalizare)",
+    "sursa_legala": "Ghid specific PNRR C1/I1 – Ordinul MMAP, MO 2022",
+    "domeniu": "Retele apa potabila si canalizare, statii epurare – aglomerari > 2000 l.e.",
+    "rata_finantare": 100.0,
+    "tva_eligibil": true,
+    "tip_finantare": "Grant PNRR 100% (fara TVA) + TVA de la buget de stat",
+    "costuri_unitare_referinta": {
+      "nota": "Cost unitar include TOATE cheltuielile eligibile (1+2+3+4+5+6)",
+      "curs": "1 EUR = 4.9195 lei (Inforeuro mai 2021)"
+    },
+    "tinte_nationale": {
+      "retele_apa_2024": "1.600 km retele distributie apa construite si operationale",
+      "retele_apa_2026": "obiectiv suplimentar pana la 30.06.2026",
+      "retele_canalizare_2024": "300 km retele canalizare (> 2000 l.e.)",
+      "retele_canalizare_2026": "2.500 km retele canalizare (> 2000 l.e.)"
+    },
+    "reguli_eligibilitate": {
+      "Cap_3_5_si_3_8_Proiectare_AT": {
+        "subcapitol": "3.5+3.8",
+        "denumire": "Proiectare si Asistenta Tehnica cumulate",
+        "limita_procentuala": 6.0,
+        "baza_calcul": "CAPITOLUL 4",
+        "baza_calcul_subcapitole": ["CAPITOLUL 4"],
+        "descriere": "In C1 Managementul Apei, proiectarea (3.1+3.5+3.8) CUMULATA este eligibila in limita a 6% din valoarea eligibila a investitiei de baza (Cap 4).",
+        "referinta": "Ghid PNRR C1/I1, Art. 11, alin (1) lit a)",
+        "atentie": "6% CUMULAT pentru 3.1+3.5+3.8, nu 5% individual!"
+      },
+      "Cap_3_7_Consultanta": {
+        "subcapitol": "3.7",
+        "denumire": "Consultanta",
+        "limita_procentuala": 4.0,
+        "baza_calcul": "CAPITOLUL 4",
+        "baza_calcul_subcapitole": ["CAPITOLUL 4"],
+        "descriere": "Consultanta (3.7) max 4% din valoarea eligibila a investitiei de baza. Conform Ghid C1 Art. 11 alin (1) lit b).",
+        "referinta": "Ghid PNRR C1/I1, Art. 11, alin (1) lit b)"
+      },
+      "Cap_5_1_Organizare_Santier": {
+        "subcapitol": "5.1",
+        "denumire": "Organizare de santier",
+        "limita_procentuala": 2.5,
+        "baza_calcul": "CAPITOLUL 4",
+        "baza_calcul_subcapitole": ["CAPITOLUL 4"],
+        "descriere": "Organizare santier max 2.5% din Cap 4.",
+        "referinta": "HG 907/2016 aplicabil C1"
+      },
+      "Cap_5_3_Diverse_Neprevazute": {
+        "subcapitol": "5.3",
+        "denumire": "Diverse si neprevazute",
+        "limita_procentuala": 10.0,
+        "baza_calcul": "SUMA_SPECIFICA",
+        "baza_calcul_subcapitole": ["1.2", "1.3", "1.4", "CAPITOLUL 2", "3.5", "3.8", "CAPITOLUL 4"],
+        "descriere": "Diverse si neprevazute max 10% (retele noi = obiective noi).",
+        "referinta": "HG 907/2016 + Ghid C1"
+      }
+    },
+    "conditii_speciale": {
+      "conectivitate_obligatorie": "Apa potabila fara canalizare: NEELIGIBIL (trebuie si canalizare)",
+      "bransamente": "Proiectele apa/canalizare trebuie sa includa obligatoriu bransamente/racorduri",
+      "aglomerare_minima": "Minim 2.000 locuitori echivalenti pentru finantare C1",
+      "plan_conformare": "Proiectul trebuie inclus in Planul accelerat de conformare cu Directivele europene"
+    }
+  },
+
+  "AFM_Apa_Canal": {
+    "id": "AFM_Apa_Canal",
+    "nume": "AFM – Sisteme de alimentare cu apa, canalizare si epurare 2024",
+    "sursa_legala": "Ordinul AFM 475/29.02.2024, MO 180/05.03.2024",
+    "domeniu": "Apa potabila si canalizare – UAT comune, orase, municipii",
+    "rata_finantare": 100.0,
+    "tva_eligibil": true,
+    "tip_finantare": "Finantare nerambursabila 100% AFM (Administratia Fondului pentru Mediu)",
+    "buget_program": "1.5 miliarde lei",
+    "limite_valorice_per_uat": {
+      "sub_5000_loc": "12 milioane lei cu TVA maxim",
+      "5001_10000_loc": "20 milioane lei cu TVA maxim",
+      "peste_10000_loc": "30 milioane lei cu TVA maxim"
+    },
+    "investitii_eligibile": [
+      "Infiintarea sistemelor de alimentare cu apa",
+      "Infiintarea sistemelor de canalizare",
+      "Extinderea sistemelor de alimentare cu apa existente",
+      "Extinderea sistemelor de canalizare existente",
+      "Modernizarea sistemelor de alimentare cu apa existente",
+      "Modernizarea sistemelor de canalizare existente"
+    ],
+    "reguli_eligibilitate": {
+      "Cap_3_1_3_5_3_8_Proiectare_AT": {
+        "subcapitol": "3.1+3.5+3.8",
+        "denumire": "Proiectare si Asistenta Tehnica CUMULATE (3.1 + 3.5 + 3.8)",
+        "limita_procentuala": 6.0,
+        "baza_calcul": "CAPITOLUL 4",
+        "baza_calcul_subcapitole": ["CAPITOLUL 4"],
+        "descriere": "Conform Ghidului AFM 2024, Art. 11 (1) lit a): cheltuielile pentru proiectare si AT, respectiv pozitiile 3.1, 3.5 si 3.8, sunt eligibile CUMULAT in limita a 6% din valoarea cheltuielilor eligibile aferente investitiei de baza (Cap 4).",
+        "referinta": "Ordinul AFM 475/2024, Art. 11 (1) lit a), MO 180/2024",
+        "atentie": "ATENTIE: 6% CUMULAT pentru 3.1+3.5+3.8 in AFM, nu 5% individual!"
+      },
+      "Cap_3_7_Consultanta": {
+        "subcapitol": "3.7",
+        "denumire": "Consultanta (management proiect + audit)",
+        "limita_procentuala": 4.0,
+        "baza_calcul": "CAPITOLUL 4",
+        "baza_calcul_subcapitole": ["CAPITOLUL 4"],
+        "descriere": "Conform Ghidului AFM 2024, Art. 11 (1) lit b): consultanta (3.7) max 4% din valoarea cheltuielilor eligibile aferente investitiei de baza. NOTA: limita este 4%, nu 5% ca in ghidurile PNRR!",
+        "referinta": "Ordinul AFM 475/2024, Art. 11 (1) lit b), MO 180/2024",
+        "atentie": "LIMITA STRICTA 4% (nu 5%!). Mai mica decat PNRR."
+      },
+      "Cap_5_1_Organizare_Santier": {
+        "subcapitol": "5.1",
+        "denumire": "Organizare de santier",
+        "limita_procentuala": 2.5,
+        "baza_calcul": "CAPITOLUL 4",
+        "baza_calcul_subcapitole": ["CAPITOLUL 4"],
+        "descriere": "Organizare santier max 2.5% din Cap 4.",
+        "referinta": "HG 907/2016 aplicabil AFM"
+      },
+      "Cap_5_3_Diverse_Neprevazute": {
+        "subcapitol": "5.3",
+        "denumire": "Diverse si neprevazute",
+        "limita_procentuala": 10.0,
+        "baza_calcul": "SUMA_SPECIFICA",
+        "baza_calcul_subcapitole": ["1.2", "1.3", "1.4", "CAPITOLUL 2", "3.5", "3.8", "CAPITOLUL 4"],
+        "descriere": "Diverse si neprevazute max 10% (infiintari si extinderi = obiective noi).",
+        "referinta": "HG 907/2016 + Ghid AFM 2024"
+      }
+    },
+    "conditii_speciale": {
+      "regula_apa_canal": "Proiectele de apa fara canalizare nu sunt eligibile! Trebuie realizate concomitent (exceptie: canalizare existenta cu capacitate disponibila).",
+      "bransamente": "Obligatoriu incluse in proiect",
+      "cheltuieli_eligibile_dupa_contractare": "AFM finateaza cheltuieli contractate DUPA aprobarea cererii de finantare (exceptie: consultanta si proiectare anterioare)",
+      "selectie": "Ordine cronologica depunere – primul venit primul servit",
+      "inscriere": "Prin aplicatia informatica AFM",
+      "limita_inscrieri": "200% din bugetul alocat programului"
+    },
+    "cheltuieli_neeligibile_specifice": [
+      "Cheltuieli bancare (comisioane, dobanzi, diferente de curs valutar)",
+      "Cheltuieli fara documente justificative valide",
+      "Lucrari executate fara autorizatie de construire (unde e necesara)",
+      "Proiecte care presupun NUMAI bransamente/racorduri",
+      "TVA recuperabila"
+    ]
+  },
+
+  "PNRR_C10_I3_Reabilitare": {
+    "id": "PNRR_C10_I3_Reabilitare",
+    "nume": "PNRR C10 I3 – Reabilitare moderata cladiri publice",
+    "sursa_legala": "Ordinul MDLPA 999/2022, Anexa 1 – Investitia I3",
+    "domeniu": "Reabilitare moderata cladiri publice: eficienta energetica + servicii publice",
+    "rata_finantare": 100.0,
+    "tva_eligibil": true,
+    "tip_finantare": "Grant PNRR 100%",
+    "reguli_eligibilitate": {
+      "Cap_3_5_Proiectare": {
+        "subcapitol": "3.5",
+        "denumire": "Proiectare",
+        "limita_procentuala": 5.0,
+        "baza_calcul": "CAPITOLUL 4",
+        "baza_calcul_subcapitole": ["CAPITOLUL 4"],
+        "descriere": "Proiectare max 5% din Cap 4.",
+        "referinta": "Ghid C10 I3 + HG 907/2016"
+      },
+      "Cap_3_7_Consultanta": {
+        "subcapitol": "3.7",
+        "denumire": "Consultanta",
+        "limita_procentuala": 5.0,
+        "baza_calcul": "CAPITOLUL 4",
+        "baza_calcul_subcapitole": ["CAPITOLUL 4"],
+        "descriere": "Consultanta (management + audit) max 5% din Cap 4.",
+        "referinta": "Ghid C10 I3"
+      },
+      "Cap_5_1_Organizare_Santier": {
+        "subcapitol": "5.1",
+        "denumire": "Organizare santier",
+        "limita_procentuala": 2.5,
+        "baza_calcul": "CAPITOLUL 4",
+        "baza_calcul_subcapitole": ["CAPITOLUL 4"],
+        "descriere": "Organizare santier max 2.5% din Cap 4.",
+        "referinta": "HG 907/2016"
+      },
+      "Cap_5_3_Diverse_Neprevazute": {
+        "subcapitol": "5.3",
+        "denumire": "Diverse si neprevazute",
+        "limita_procentuala": 20.0,
+        "baza_calcul": "SUMA_SPECIFICA",
+        "baza_calcul_subcapitole": ["1.2", "1.3", "1.4", "CAPITOLUL 2", "3.5", "3.8", "CAPITOLUL 4"],
+        "descriere": "Reabilitarile sunt INTERVENTII (DALI), deci limita este 20%, nu 10%.",
+        "referinta": "HG 907/2016 art. 10 - interventii la constructii existente",
+        "atentie": "20% pentru interventii la cladiri existente!"
+      }
+    }
+  }
+}
